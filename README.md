@@ -18,7 +18,7 @@ All layers were converted from the KMZ files provided by WWF Madagascar. Commune
 
 ## Basemaps
 
-- **Map** (default): WWF light base style, adapted from the WWF KAZA base style (CARTO vector tiles; English labels, wetlands and main roads added).
+- **Map** (default): WWF light base style, adapted from the WWF base style (CARTO vector tiles; English labels, wetlands and main roads added).
 - **Satellite:** Esri World Imagery – shows the mangroves.
 - **Dark:** CARTO Dark Matter.
 
