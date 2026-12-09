@@ -7,11 +7,12 @@ Interactive web map of the proposed project area (IKI Medium Grants concept note
 | File | What it is |
 |---|---|
 | `index.html` | The map. Self-contained: all layers are embedded, so it works as a single page. |
-| `data/project_sites_tgrn.geojson` | 7 project sites – mangrove management areas (TGRN) |
+| `data/project_sites_tgrn.geojson` | 7 proposed intervention sites – mangrove management areas (TGRN) |
 | `data/fisheries_zones_tgrh.geojson` | Community fisheries zones (TGRH) |
 | `data/communes.geojson` | Communes of intervention (simplified) |
 | `data/districts.geojson` | Districts (simplified) |
 | `data/batan_management_areas.geojson` | BATAN area management plan zones |
+| `data/mangroves_gmw_2025.geojson` | Mangrove cover 2025, Global Mangrove Watch v4.1.12 (Bunting et al. 2026, doi:10.5281/zenodo.21346457, CC BY 4.0), clipped to 48.45–49.20 E, 12.60–13.75 S and simplified (~22 m tolerance, patches under ~0.2 ha removed) |
 
 All layers were converted from the KMZ files provided by WWF Madagascar. Commune and district boundaries were simplified to keep the page small; site and fisheries-zone boundaries are near original resolution.
 
