@@ -7,8 +7,8 @@ Interactive web map of the proposed project area (IKI Medium Grants concept note
 | File | What it is |
 |---|---|
 | `index.html` | The map. Self-contained: all layers are embedded, so it works as a single page. |
-| `data/project_sites_tgrn.geojson` | 7 proposed intervention sites – mangrove management areas (TGRN) |
-| `data/fisheries_zones_tgrh.geojson` | Community fisheries zones (TGRH) |
+| `data/project_sites_tgrn.geojson` | 7 community mangrove zones (TGRN) |
+| `data/fisheries_zones_tgrh.geojson` | 8 fisheries zones (TGRH) in Ambaro Bay; 4 belong to project villages (Ambodibonara, Ampasivelona, Ankazomborona, Antenina), per WWF Madagascar Dec 2026 |
 | `data/communes.geojson` | Communes of intervention (simplified) |
 | `data/districts.geojson` | Districts (simplified) |
 | `data/batan_management_areas.geojson` | BATAN area management plan zones |
@@ -18,7 +18,7 @@ All layers were converted from the KMZ files provided by WWF Madagascar. Commune
 
 ## Basemaps
 
-- **Map** (default): WWF light base style, adapted from the WWF base style (CARTO vector tiles; English labels, wetlands and main roads added).
+- **Map** (default): WWF light base style, adapted from the WWF KAZA base style (CARTO vector tiles; English labels, wetlands and main roads added).
 - **Satellite:** Esri World Imagery – shows the mangroves.
 - **Dark:** CARTO Dark Matter.
 
