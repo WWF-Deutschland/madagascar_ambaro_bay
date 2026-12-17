@@ -48,4 +48,5 @@ Map: Helga Kuechly, WWF Germany, December 2026 · Contact: globil@wwf.de
 
 ## Sources
 
-Boundaries: WWF Madagascar. Basemaps: Esri World Imagery; © OpenStreetMap contributors; © CARTO. Map library: MapLibre GL JS (BSD-3-Clause).
+Boundaries: WWF Madagascar. Basemaps: Esri World Imagery; © OpenStreetMap contributors; © CARTO. 
+Built with open-source tools (MapLibre GL JS). Web map code developed with AI assistance.
